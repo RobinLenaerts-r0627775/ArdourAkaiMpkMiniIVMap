@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ArdourMIDIBindings version="1.0.0" name="AKAI MPK mini IV (User Preset)" manufacturer="Akai">
+  <DeviceInfo bank-size="8"/>
+  <Binding channel="1" ctl="20" uri="/route/gain B1"/>
+  <Binding channel="1" ctl="21" uri="/route/gain B2"/>
+  <Binding channel="1" ctl="22" uri="/route/gain B3"/>
+  <Binding channel="1" ctl="23" uri="/route/gain B4"/>
+  <Binding channel="1" ctl="24" uri="/route/gain B5"/>
+  <Binding channel="1" ctl="25" uri="/route/gain B6"/>
+  <Binding channel="1" ctl="26" uri="/route/gain B7"/>
+  <Binding channel="1" ctl="27" uri="/route/gain B8"/>
+</ArdourMIDIBindings>
